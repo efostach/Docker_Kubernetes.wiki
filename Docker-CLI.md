@@ -4,7 +4,7 @@
 
 `$ docker container [command_name]`
 
-| Command Name | Description |
+| [command_name] | Description |
 | --- | --- |
 | ls | Вывод списка работающих контейнеров. |
 | run | Создание контейнера и его запуск. |
@@ -16,6 +16,14 @@
 | logs | Вывод логов. |
 | inspect | Вывод подробной информации о контейнере. |
 
+## Работа с образамии
 
+`$ docker image [command_name]`
+
+| [command_name] | Description |
+| --- | --- |
+| build | Сборка образа. |
+| run |  |
+| run |  |
 | run |  |
 | run |  |
