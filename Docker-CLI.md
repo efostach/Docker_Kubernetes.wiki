@@ -14,6 +14,14 @@
 | logs | Вывод логов. |
 | inspect | Вывод подробной информации о контейнере. |
 
+`$ docker rename [name_from] [name_to]` - переименование контейнера
+
+`$ docker update --cpu-shares 512 -m 300M [container_name]` - обновление контейнера
+
+`$ docker restart [container_name]` - перезапуск контейнера
+
+`$ docker container prune ` - удаление всех остановленных контейнеров
+
 ## Работа с образами
 
 `$ docker image [command_name]`
@@ -33,13 +41,41 @@
 
 `$ docker version` - показывает ведения о версиях клиента и сервера Docker
 
-`$ docker login` - вход в реестр Docker
+`$ docker login` или `$ docker login localhost:8080` - вход в реестр Docker
+
+`$ docker logout` или `$ docker logout localhost:8080` - выход из реестра Docker
+
+`$ docker pull [container_name]` или `$ docker pull eon01/nginx localhost:5000/myadmin/nginx` - выгрузка образа из реестра Docker
+
+`$ docker push eon01/nginx` или `$ docker push eon01/nginx localhost:5000/myadmin/nginx` - выгрузка образа из реестра Docker
 
 `$ docker ps` - показывает запущенные контейнеры
 
 `$ docker ps -a` - показывает запущенные и остановленные контейнеры
 
+`$ docker network create -d overlay [network_name]` или `$ docker network create -d bridge [network_name]` - создание сети
 
+`$ docker network create -d overlay \
+  --subnet=192.168.0.0/16 \
+  --subnet=192.170.0.0/16 \
+  --gateway=192.168.0.100 \
+  --gateway=192.170.0.100 \
+  --ip-range=192.168.1.0/24 \
+  --aux-address="my-router=192.168.1.5" --aux-address="my-switch=192.168.1.6" \
+  --aux-address="my-printer=192.170.1.5" --aux-address="my-nas=192.170.1.6" \
+  [network_name]` - создание сети
+
+`$ docker network rm [network_name]` - удаление сети
+
+`$ docker network ls` - список сетей
+
+`$ docker network inspect [network_name]` - информация о сети
+
+`$ docker network connect [network_name] [container_name]` - подключение работающего контейнера к сети
+
+`$ docker run -it -d --network=[network_name] [container_name]` - подключение контейнера к сети при его запуске
+
+`$ docker network disconnect [network_name] [container_name]` - отключение контейнера от сети
 
 
 ***
