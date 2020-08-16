@@ -45,6 +45,8 @@
 
 `$ sha256sum [file_name]`
 
+`# cat /proc/version` - узнать, какой дистрибутив линукса в контейнере
+
 `$ docker run ubuntu:18.04`
 
 `$ docker cp [container_name]:/hello [file_name]` - копирование файла из контейнера в локальную файловую систему
