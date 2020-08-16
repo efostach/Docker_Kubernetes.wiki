@@ -41,6 +41,8 @@
 
 `$ cat > [file_name]`
 
+`# df -h`
+
 `$ sha256sum [file_name]`
 
 `$ docker run ubuntu:18.04`
