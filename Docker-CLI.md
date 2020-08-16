@@ -47,6 +47,10 @@
 
 `# cat /proc/version` - узнать, какой дистрибутив линукса в контейнере
 
+`apt-get update && apt-get install -y procps` - установить пакет ps в контейнер
+
+`ps aux | grep httpd` - посмотреть запущенные процессы в контейнере ии отфильтровать их по имени проесса
+
 `$ docker run ubuntu:18.04`
 
 `$ docker cp [container_name]:/hello [file_name]` - копирование файла из контейнера в локальную файловую систему
