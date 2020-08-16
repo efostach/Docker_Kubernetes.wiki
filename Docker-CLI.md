@@ -39,6 +39,10 @@
 
 ## Другие команды
 
+`$ cat > [file_name]`
+
+`$ sha256sum [file_name]`
+
 `$ docker version` - показывает ведения о версиях клиента и сервера Docker
 
 `$ docker login` или `$ docker login localhost:8080` - вход в реестр Docker
