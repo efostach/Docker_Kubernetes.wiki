@@ -41,11 +41,13 @@
 
 `$ cat > [file_name]`
 
-`# df -h`
+`# df -h` - показать объем занимаемой памяти
 
 `$ sha256sum [file_name]`
 
 `$ docker run ubuntu:18.04`
+
+`$ docker cp [container_name]:/hello [file_name]` - копирование файла из контейнера в локальную файловую систему
 
 `$ docker version` - показывает ведения о версиях клиента и сервера Docker
 
