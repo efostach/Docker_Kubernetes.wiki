@@ -43,6 +43,8 @@
 
 `$ sha256sum [file_name]`
 
+`$ docker run ubuntu:18.04`
+
 `$ docker version` - показывает ведения о версиях клиента и сервера Docker
 
 `$ docker login` или `$ docker login localhost:8080` - вход в реестр Docker
